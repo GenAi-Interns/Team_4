@@ -1,0 +1,113 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Python
+.venv/
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Logs and runtime output
+*.log
+*.log.*
+logs/
+*.tmp
+*.temp
+tmp/
+temp/
+.tmp*/
+*.pid
+*.stackdump
+*.dmp
+
+# Backend runtime storage
+backend/temp/
+backend/models/
+vector_db/
+qdrant_storage/
+qdrant_data/
+snapshots/
+storage/
+uploads/
+uploaded_files/
+temp_highlights/
+temp_summaries/
+
+# Local databases and dumps
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+*.bak
+*.backup
+*.old
+
+# Uploaded/private documents and media
+policies/*
+!policies/.gitkeep
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.csv
+*.tsv
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.wav
+*.mp3
+!policy-ui/public/*.png
+!policy-ui/src/assets/*.png
+!policy-ui/src/assets/*.jpg
+!policy-ui/src/assets/*.jpeg
+!policy-ui/src/assets/*.gif
+
+# Frontend
+node_modules/
+policy-ui/node_modules/
+policy-ui/build/
+policy-ui/dist/
+policy-ui/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Notebooks and checkpoints
+*.ipynb
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated diffs and local diagnostics
+*.patch
+vector_context.json
+!archive/dev_only/*.patch
+!archive/dev_only/vector_context.json
